@@ -6,7 +6,7 @@ O ProjetoRentAuto é uma plataforma online que facilita o aluguel de veículos, 
 
 ## Integrantes
 
-Pedro Henrique Ferreira Valim - 24.123.048-1
-Rafael Takahagi Mendes - 24.123.050-7
-Renan Casemiro Hessel - 24.123.019-2
+Pedro Henrique Ferreira Valim - 24.123.048-1 <br>
+Rafael Takahagi Mendes - 24.123.050-7 <br>
+Renan Casemiro Hessel - 24.123.019-2 <br>
 
