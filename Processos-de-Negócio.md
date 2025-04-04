@@ -8,6 +8,7 @@ Nosso projeto pretende atender o cliente da melhor maneira possível, conciliand
 
 ![image](https://github.com/user-attachments/assets/4a91d3cf-aeaa-4326-8337-bce95a744586)
 
+![image](https://github.com/user-attachments/assets/278a5d2f-9012-4185-a79d-38c8bc4d96c0)
 
 ## Processo de retirada
 
@@ -15,8 +16,16 @@ Nosso projeto pretende atender o cliente da melhor maneira possível, conciliand
 
 ![image](https://github.com/user-attachments/assets/bfd08924-0360-4d5f-b4ee-e1f57ebc073a)
 
+![image](https://github.com/user-attachments/assets/689074db-4435-45b0-b866-8fe0854896d8)
+
 ## Processo de devolução
 
 É o processo onde o usuário fará a devolução do veículo alugado, apresentando seus documentos e o código de devolução, a empresa fará a verificação dos dados fornecidos e juntamente à este procedimento será realizado a análise da integridade física do veículo, o que poderá ocasionar em uma taxa de manutenção para o cliente.
 
 ![image](https://github.com/user-attachments/assets/5124a904-6f8b-4f06-968c-f66c8677e094)
+
+![image](https://github.com/user-attachments/assets/b7b898be-956b-4e50-9ba5-f03d3650bb92)
+
+![image](https://github.com/user-attachments/assets/62cbbede-0de2-4d77-a7cc-5df70593c9ad)
+
+
