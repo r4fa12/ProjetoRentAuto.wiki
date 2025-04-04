@@ -59,3 +59,5 @@ RFN6: Todo cliente cadastrado no software teve suas informações pessoais checa
 
 RFN7: Durante todo o processo de alocação de veículos, sempre haverá respeito mútuo entre cliente e locadora, impedindo roubos e qualquer outro tipo de violação contra a pessoa física.
 
+## Protótipos
+
