@@ -98,4 +98,17 @@ RFN7: Durante todo o processo de alocação de veículos, sempre haverá respeit
 ![image](https://github.com/user-attachments/assets/c389889e-5aa8-495e-bb83-8d4504db44fb)
 
 
+#### • Área do pagamento
+
+![image](https://github.com/user-attachments/assets/aaba1131-4655-488a-8817-460728e19a0c)
+
+
+#### • Confirmação do pagamento + Código de retirada
+
+![image](https://github.com/user-attachments/assets/f764ae4e-032c-4eb4-9160-2ccb65e0d2b7)
+
+
+
+
+
  
